@@ -1,0 +1,18 @@
+.bg-orange{
+    background: orange;
+}
+.text-orange{
+    color:orange
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: white !important;
+    background: orange;
+    padding: 16px !important;
+}
+.nav-link{
+    padding: 16px !important;
+    color:orange !important
+}
+.content-2{
+    background: url('../images/8.jpg');
+}
